@@ -3,7 +3,7 @@
   "version": "0.0.0",
   "description": "Description for NgxNosqlCrm",
   "private": true,
-  "license": "UNLICENSED",
+  "license": "SEE LICENSE IN LICENSE",
   "cacheDirectories": [
     "node_modules"
   ],
